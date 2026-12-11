@@ -21,6 +21,7 @@ public class EmployeeEntity {
 	private int id;
 	private String nameString;
 	private String roleString;
+	private String branch;
 	
 	
 
