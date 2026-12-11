@@ -15,14 +15,13 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @Table(name = "emptab")
 public class EmployeeEntity {
-	
+
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private int id;
 	private String nameString;
 	private String roleString;
 	private String salary;
-	
-	
+	private String branch;
 
 }
